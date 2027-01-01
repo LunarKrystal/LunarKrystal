@@ -172,9 +172,13 @@
 <h2 align="center">⏱️ Coding Activity</h2>
 
 <!--START_SECTION:waka-->
-<p align="center">
-  <i>⏳ WakaTime stats will show up here once the workflow has synced.</i>
-</p>
+
+```txt
+From: 24 December 2026 - To: 31 December 2026
+
+No activity tracked
+```
+
 <!--END_SECTION:waka-->
 
 <p align="center">
