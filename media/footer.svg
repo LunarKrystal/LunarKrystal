@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 140" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="fbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0A1A"/>
+      <stop offset="50%" stop-color="#1E1145"/>
+      <stop offset="100%" stop-color="#0A0A1A"/>
+    </linearGradient>
+    <linearGradient id="fgrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#6C63FF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="fglow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="140" fill="url(#fbg)"/>
+  <rect x="0" y="0" width="1280" height="3" fill="url(#fgrad)" opacity="0.9"/>
+  <path d="M0,80 C320,40 640,120 960,80 C1120,60 1220,90 1280,70 L1280,140 L0,140 Z" fill="#6C63FF" opacity="0.08"/>
+  <text x="640" y="72" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="22" font-weight="700" fill="url(#fgrad)" filter="url(#fglow)" letter-spacing="3">✦ Thanks for stopping by ✦</text>
+  <text x="640" y="105" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="13" font-weight="500" fill="#94A3B8" letter-spacing="2">Built with ☕ &amp; code · LunarKrystal</text>
+</svg>

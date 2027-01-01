@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A1A"/>
+      <stop offset="45%" stop-color="#1A1035"/>
+      <stop offset="75%" stop-color="#1E1145"/>
+      <stop offset="100%" stop-color="#0A0A1A"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="50%" stop-color="#6C63FF"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="moonGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#FFE4A0"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8DC" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#A78BFA" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6C63FF" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#6C63FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="nebula2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glowText" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowMoon" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="320" fill="url(#bg)"/>
+  <circle cx="180" cy="80" r="180" fill="url(#nebula1)"/>
+  <circle cx="1080" cy="260" r="200" fill="url(#nebula2)"/>
+
+  <circle cx="1090" cy="90" r="150" fill="url(#moonGlow)"/>
+  <circle cx="1090" cy="90" r="58" fill="url(#moonGrad)" filter="url(#glowMoon)"/>
+  <circle cx="1072" cy="78" r="6" fill="#E8D9A0" opacity="0.5"/>
+  <circle cx="1105" cy="100" r="9" fill="#E8D9A0" opacity="0.4"/>
+  <circle cx="1090" cy="115" r="4" fill="#E8D9A0" opacity="0.5"/>
+
+  <g fill="#FFF8DC">
+    <circle cx="120" cy="60" r="1.6"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" repeatCount="indefinite"/></circle>
+    <circle cx="320" cy="40" r="1.2"><animate attributeName="opacity" values="1;0.3;1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="80" r="1.8"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.1s" repeatCount="indefinite"/></circle>
+    <circle cx="700" cy="55" r="1.4"><animate attributeName="opacity" values="0.5;1;0.5" dur="3.8s" repeatCount="indefinite"/></circle>
+    <circle cx="880" cy="130" r="1.6"><animate attributeName="opacity" values="1;0.4;1" dur="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="240" cy="220" r="1.4"><animate attributeName="opacity" values="0.3;1;0.3" dur="3.5s" repeatCount="indefinite"/></circle>
+    <circle cx="420" cy="270" r="1.8"><animate attributeName="opacity" values="0.6;1;0.6" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="620" cy="240" r="1.2"><animate attributeName="opacity" values="1;0.3;1" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="285" r="1.5"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1000" cy="250" r="1.4"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="60" cy="280" r="1.6"><animate attributeName="opacity" values="1;0.4;1" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="1180" cy="180" r="1.2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="40" r="1.4"><animate attributeName="opacity" values="0.6;1;0.6" dur="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="400" cy="160" r="1.0"><animate attributeName="opacity" values="0.5;1;0.5" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <g opacity="0.55">
+    <polygon points="70,240 90,210 110,240 90,270" fill="#6C63FF" opacity="0.35">
+      <animateTransform attributeName="transform" type="rotate" from="0 90 240" to="360 90 240" dur="24s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="200,170 215,150 230,170 215,190" fill="#22D3EE" opacity="0.45">
+      <animateTransform attributeName="transform" type="rotate" from="0 215 170" to="-360 215 170" dur="30s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="1180,260 1195,240 1210,260 1195,280" fill="#A78BFA" opacity="0.4">
+      <animateTransform attributeName="transform" type="rotate" from="0 1195 260" to="360 1195 260" dur="28s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <text x="640" y="180" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',monospace" font-size="78" font-weight="800" fill="url(#nameGrad)" filter="url(#glowText)" letter-spacing="2">LunarKrystal</text>
+  <text x="640" y="230" text-anchor="middle" font-family="'JetBrains Mono',monospace" font-size="18" font-weight="500" fill="#94A3B8" letter-spacing="4">◆ BOT · AUTOMATION · API ARCHITECTURE ◆</text>
+  <rect x="0" y="316" width="1280" height="4" fill="url(#nameGrad)" opacity="0.8"/>
+</svg>
