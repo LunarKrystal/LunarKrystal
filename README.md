@@ -45,11 +45,7 @@
 </p>
 
 <!-- ===================== ABOUT ME ===================== -->
-<h2 align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Crystal%20Ball.png" width="28" alt="🌌"/>
-  About Me
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Crystal%20Ball.png" width="28" alt="🌌"/>
-</h2>
+<h2 align="center">🔮 About Me 🔮</h2>
 
 <table align="center">
   <tr>
