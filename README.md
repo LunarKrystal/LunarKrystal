@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== ABOUT ME ===================== -->
@@ -75,7 +75,7 @@
 </table>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== TECH STACK ===================== -->
@@ -97,7 +97,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== GITHUB STATS ===================== -->
@@ -131,7 +131,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== PROFILE SUMMARY CARDS ===================== -->
@@ -152,7 +152,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== METRICS ===================== -->
@@ -165,7 +165,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== WAKATIME ===================== -->
@@ -178,7 +178,7 @@
 <!--END_SECTION:waka-->
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== SPOTIFY ===================== -->
@@ -200,7 +200,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== DEV QUOTE ===================== -->
@@ -211,7 +211,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== FEATURED PROJECTS ===================== -->
@@ -246,7 +246,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== CONNECT ===================== -->
@@ -269,7 +269,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== SUPPORT ===================== -->
@@ -286,7 +286,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== SNAKE ===================== -->
@@ -301,7 +301,7 @@
 </p>
 
 <p align="center">
-  <img src="./media/divider.svg" alt="divider" width="100%"/>
+  <img src="https://raw.githubusercontent.com/LunarKrystal/LunarKrystal/master/media/divider.svg?v=3" alt="divider" width="100%" height="32"/>
 </p>
 
 <!-- ===================== GUESTBOOK ===================== -->
