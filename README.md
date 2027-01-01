@@ -10,7 +10,7 @@
 
 <!-- ===================== TYPING ===================== -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=NodeJS+%7C+Python+%7C+C%2B%2B;Bot+%26+Automation+Developer;API+Architecture+Enthusiast;Always+learning+new+things..." alt="Typing SVG"/>
   </a>
 </p>
@@ -29,13 +29,13 @@
 
 <!-- ===================== PROFILE OF THE MONTH (DevTrack) ===================== -->
 <p align="center">
-  <a href="https://devtrack.live/u/LunarKrystal">
+  <a href="https://devtrack.live/u/lunarkrystal">
     <img src="https://devtrack.live/api/badge/rank?user=LunarKrystal" alt="DevTrack Rank Badge" height="56"/>
   </a>
-  <a href="https://devtrack.live/u/LunarKrystal">
+  <a href="https://devtrack.live/u/lunarkrystal">
     <img src="https://devtrack.live/api/badge/streak-shield?user=LunarKrystal" alt="Coding Streak Badge" height="56"/>
   </a>
-  <a href="https://devtrack.live/u/LunarKrystal">
+  <a href="https://devtrack.live/u/lunarkrystal">
     <img src="https://devtrack.live/api/badge/commits?user=LunarKrystal" alt="Commits This Month Badge" height="56"/>
   </a>
 </p>
@@ -70,7 +70,7 @@
   </tr>
   <tr>
     <td>📫 <b>Reach me</b></td>
-    <td><a href="https://m.me/LunarKrystal">Messenger</a> · <a href="mailto:khoi0603k@gmail.com">Email</a> · <a href="https://github.com/LunarKrystal">GitHub</a></td>
+    <td><a href="https://www.messenger.com/t/LunarKrystal">Messenger</a> · <a href="mailto:khoi0603k@gmail.com">Email</a> · <a href="https://github.com/LunarKrystal">GitHub</a></td>
   </tr>
 </table>
 
@@ -120,7 +120,7 @@
 
 <p align="center">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=LunarKrystal&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6&title=FFF8DC" alt="Trophies"/>
+    <img src="https://github-profile-trophy-unserori.vercel.app/?username=LunarKrystal&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" alt="Trophies"/>
   </a>
 </p>
 
@@ -160,7 +160,7 @@
 
 <p align="center">
   <a href="https://github.com/lowlighter/metrics">
-    <img src="./metrics.svg" alt="GitHub Metrics" width="100%"/>
+    <img src="./github-metrics.svg" alt="GitHub Metrics" width="100%"/>
   </a>
 </p>
 
@@ -207,7 +207,7 @@
 <h2 align="center">💬 Dev Quote</h2>
 
 <p align="center">
-  <img src="https://github-readme-quotes.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
 </p>
 
 <p align="center">
@@ -253,7 +253,7 @@
 <h2 align="center">🌐 Connect with me</h2>
 
 <p align="center">
-  <a href="https://m.me/LunarKrystal" target="_blank">
+  <a href="https://www.messenger.com/t/LunarKrystal" target="_blank">
     <img src="https://img.shields.io/badge/Messenger-0088CC?style=for-the-badge&logo=messenger&logoColor=white&labelColor=1A1035" alt="Messenger"/>
   </a>
   <a href="https://github.com/LunarKrystal" target="_blank">
@@ -280,11 +280,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.buymeacoffee.com/LunarKrystal" target="_blank">
+  <a href="https://buymeacoffee.com/LunarKrystal" target="_blank">
     <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black&labelColor=1A1035" alt="Buy Me A Coffee"/>
-  </a>
-  <a href="https://github.com/sponsors/LunarKrystal" target="_blank">
-    <img src="https://img.shields.io/badge/Sponsor-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=1A1035" alt="Sponsor"/>
   </a>
 </p>
 
